@@ -1,0 +1,166 @@
+/* CSS Reset */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* CSS Variable */
+:root{
+    --navbar-height:59px;
+}
+
+/* Navigation bar */
+#navbar{
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 0;
+}
+#navbar::before{
+   content: "";
+   background-color: black;
+   position: absolute;
+   height: 100%;
+   width: 100%;
+     top: 0px;
+   left: 0px;
+   z-index: -1;
+   opacity: 0.4;
+}
+/* Navigation bar: logo and h1 */
+#logo{
+    margin: 2px 10px;
+}
+
+#logo h1{
+    font-size: 45px;
+    font-family: "Dancing Script", cursive;
+    margin: 3px 45px;
+}
+#logo h1 span{
+    color: red;
+}
+
+/* Navigation bar: list styling */
+
+#navbar ul{
+    display: flex;
+    font-family: "Dancing Script", cursive;
+}
+
+#navbar ul li{
+    list-style: none;
+    font-size: 1.3rem;
+}
+#navbar ul li a{
+    color: white;
+    display: block;
+    padding: 3px 53px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+#navbar ul li a:hover{
+    color: black;
+    background-color: rgb(218, 185, 185);
+}
+/* Home Section  */
+#Home{
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    height: 525px;
+    justify-content: center;
+    align-items: center;
+}
+
+#Home::before{
+   content: "";
+   position: absolute;
+   background: url(./image/bg2.jpg) no-repeat center center/cover;
+   height: 70%;
+   top: 0px;
+   left: 0px;
+   width: 100%;
+   z-index: -1;
+   opacity: 0.89;
+}
+#Home h1{
+    color: rgb(218, 224, 226);
+    text-align: center;
+    font-family: "Dancing Script", cursive;
+}
+
+#Home p{
+    color: rgb(218, 224, 226);
+    text-align: center;
+    font-family: sans-serif;
+}
+
+/* Image bar section */
+.main{
+    display: flex;
+    flex: 1;
+    padding: 10px 10px;
+    flex-direction: column;
+    font-family: "Dancing Script", cursive;
+}
+.img-hadding{
+    font-size: 50px;
+    font: bold;
+}
+.img-bar{
+    display: flex;
+    flex: 1;
+    overflow: scroll;
+     background: rgb(248, 247, 247);
+     border-radius: 14px;
+}
+.img-bar>img{
+    flex: 1;
+    max-width: 14%;
+}
+
+
+/* Services Section */
+#services{
+    margin: 23px;
+    display: flex;
+}
+#services .box{
+    border: 2px solid brown;
+    padding: 23px;
+    margin: 3px 6px;
+    border-radius: 28px;
+    background: #e8dede;
+}
+#services .box img{
+    height: 150px;
+    margin: auto;
+    display: block;
+}
+
+/* Utility class */
+.h-primary{
+    font-size: 2.8rem;
+    padding: 6px;
+    font-family: "Dancing Script", cursive;
+}
+.h-secondary{
+    font-size: 2.8rem;
+    padding: 11px;
+    font-family: "Dancing Script", cursive;
+}
+.btn{
+    padding: 6px 20px;
+    border: 2px solid white;
+    background-color: rgb(230 70 70);
+    color: white;
+    margin: 17px;
+    font-family: "Dancing Script", cursive;
+    font-size: 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.center{
+    text-align: center;
+}
